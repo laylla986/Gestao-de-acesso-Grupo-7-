@@ -19,3 +19,5 @@ Use as seguintes credenciais para testar a autenticação:
 | Usuário (Login) | Senha |
 | :---      | :---        |
 | **admin** | **admin123**|
+| **teste** | **123456**  |
+
